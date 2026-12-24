@@ -1,0 +1,17 @@
+x = "This is a free source code"
+
+# looping through x
+for c in x:
+    print(c)
+
+# checking if "free" is in x    
+print("free" in x)
+
+# length of x
+print(len(x))
+
+# slicing string
+print(x[2:5])
+print(x[2:])
+print(x[:10])
+print(x[-5:-2])
