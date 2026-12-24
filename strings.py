@@ -29,3 +29,7 @@ p = "Humayra"
 q = "Nuha"
 name = p + " " + q
 print(name)
+
+p = 2
+price = f"The price is {p:.2f} dollars"
+print(price)
