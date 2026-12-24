@@ -23,3 +23,9 @@ print(a.lower())
 print(a.strip())
 print(a.split(","))
 print(a.replace("H", "J"))
+
+# concatenate string
+p = "Humayra"
+q = "Nuha"
+name = p + " " + q
+print(name)
