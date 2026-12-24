@@ -15,3 +15,11 @@ print(x[2:5])
 print(x[2:])
 print(x[:10])
 print(x[-5:-2])
+
+# modify string
+a = " Hello, World! "
+print(a.upper())
+print(a.lower())
+print(a.strip())
+print(a.split(","))
+print(a.replace("H", "J"))
