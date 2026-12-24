@@ -8,3 +8,7 @@ try:
         f.close()
 except:
     print("Something went wrong when opening the file")
+    
+x = -1 
+if x < 0:
+    raise Exception("x is less than 0")
