@@ -1,6 +1,6 @@
 # Generators are functions that can pause and resume their action
 # When a generator function is called, it returns a generator object which is an iterator
-# he code inside the function is not executed yet, it is only compiled. The function only executes when you iterate over the generator.
+# The code inside the function is not executed yet, it is only compiled. The function only executes when you iterate over the generator.
 
 def myGenerator():
     yield 1
