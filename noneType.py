@@ -3,3 +3,5 @@ def myFunc():
 
 x = myFunc()
 print(x, type(x))
+
+print(bool(None))
