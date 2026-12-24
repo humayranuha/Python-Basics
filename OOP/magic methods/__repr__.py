@@ -10,3 +10,5 @@ class Person:
 
 p1 = Person("Tobias", 25)
 print(p1)
+
+# __str__() gives a short, readable text. __repr__() gives a more technical result, that looks like the code needed to recreate the object.
