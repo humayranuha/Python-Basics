@@ -1,3 +1,6 @@
+# double underscore indicates private data, single underscroe indicates protected data
+# private properties can be accessed with mangled name but not recommended
+
 class Calculator:
     def __init__(self):
         self.result = 0
@@ -38,3 +41,14 @@ print(p1.get_age())
 
 p1.set_age(26)
 print(p1.get_age())
+
+
+# class Person:
+#     def __init__(self, name, age):
+#         self.name = name
+#         self.__age = age
+
+# p1 = Person("Emil", 30)
+
+# # This is how Python mangles the name:
+# print(p1._Person__age) # Not recommended!
